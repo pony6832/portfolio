@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>導演知識庫與工具｜Pony Ma／馬樹立</title>
+<meta name="description" content="Pony's AIGC 電影技法知識庫、AIGC 導演 Skill、動態效果圖鑑、Agent 排程與品質閘門：把導演經驗變成可重複、可驗收的流程。">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f6adc6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="book.css?v=15">
+</head>
+<body data-page="toolkit">
+<a class="skip" href="#melies">跳到內容</a>
+<div id="site-header"></div>
+
+<main>
+  <header class="opener">
+    <div class="wrap opener-in">
+      <div class="opener-copy">
+        <div>
+          <p class="lead">AI 影片最大的風險不是畫面不夠美，而是每次都靠運氣。我把鏡頭語言、角色一致性、動態效果與驗收規則，做成可查詢、可呼叫、可檢查的工具，讓團隊與 Agent 都用同一套標準工作。</p>
+          <nav class="toc-mini" aria-label="本章內容">
+            <a href="#vault">專屬知識資料庫 <span>5 套</span></a>
+            <a href="#melies">電影技法知識庫 <span>424 項</span></a>
+            <a href="#skills">導演 Skill <span>5 個</span></a>
+            <a href="#motion">動態效果圖鑑 <span>379 種</span></a>
+            <a href="#agents">Agent 與排程 <span>每週</span></a>
+            <a href="#guards">品質閘門 <span>4 道</span></a>
+            <a href="#pipeline">本機製作管線與歸檔 <span>168 案</span></a>
+            <a href="#dev">斜槓開發與自製工具 <span>5 類</span></a>
+          </nav>
+        </div>
+        <p class="opener-lat" lang="en" aria-hidden="true">Toolkit</p>
+      </div>
+      <h1 class="vtitle"><span>導演知識庫與工具，</span><span>讓經驗可以重複使用</span></h1>
+    </div>
+  </header>
+
+  <!-- 專屬知識資料庫 -->
+  <section class="sec white" id="vault" aria-labelledby="vault-title">
+    <div class="wrap cols">
+      <div class="side">
+        <h2 id="vault-title"><span class="ph">專屬的</span><span class="ph">商用知識資料庫</span></h2>
+        <p>這五套資料庫與工具由我自行建置、持續累積，是我接案製作的底層資料。部署在本機，不開放公開下載。</p>
+        <p>數字統計至 2026 年 12 月。</p>
+      </div>
+      <div class="ledger">
+        <article><div><h3>百寶格</h3><span class="tag">工具索引</span></div><div><p>把自製與引進的技能、固定流程和仿效手法取上暱稱，說出暱稱就能叫出對應的工具或照流程開工。</p><p class="fact">目前登記：<b>77</b> 項技能與流程</p></div></article>
+        <article><div><h3>Pony's AIGC 知識庫</h3><span class="tag">鏡頭語言</span></div><div><p>電影技法、畫面風格與視覺型態的查詢庫，寫分鏡時直接引用編號。<a href="#melies">看技法預覽</a></p><p class="fact"><b>424</b> 項技法 · <b>447</b> 筆知識條目 · <b>62</b> 種風格 · <b>411</b> 種視覺型態</p></div></article>
+        <article><div><h3>百人角色場景圖庫</h3><span class="tag">角色與場景</span></div><div><p>原創角色設定卡、多角度與表情服裝一致性套件、配對場景與名車設定卡，可搜尋、收藏、比對版本，讓同一個角色在不同鏡頭裡維持一致。</p><p class="fact"><b>789</b> 位角色 · <b>876</b> 張場景圖 · <b>150</b> 款名車 · 現行素材 <b>3,908</b> 張</p></div></article>
+        <article><div><h3>動態效果圖鑑</h3><span class="tag">動態設計</span></div><div><p>短影音與解說片的動畫、字卡、轉場與數據動畫，每種可預覽、填參數後直接製作。<a href="#motion">看圖鑑示範</a></p><p class="fact"><b>379</b> 種動態效果</p></div></article>
+        <article><div><h3>選角導演台</h3><span class="tag">前期企劃</span></div><div><p>自製的本機企劃工具：從圖庫選角選景、定調性與片長、排十二鏡，匯出企劃包後直接接到生成與製作流程。</p><p class="fact">最多 <b>4</b> 個角色位置 · <b>18</b> 種作品調性 · <b>48</b> 種畫面風格 · <b>12</b> 鏡分鏡</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 技法知識庫 -->
+  <section class="sec" id="melies" aria-labelledby="mel-title">
+    <div class="wrap cols">
+      <div class="side">
+        <h2 id="mel-title"><span class="ph">Pony's AIGC</span><span class="ph">電影技法知識庫</span></h2>
+        <div class="facts">
+          <div><b>424</b><span>項技法，每項都有預覽影片</span></div>
+          <div><b>MEL-424</b><span>目前編到的技法編號</span></div>
+        </div>
+        <p>本機的私人網站，不上雲端。</p>
+      </div>
+      <div>
+        <div class="prose">
+          <p>每一條技法都對應一個編號（MEL-xxx），包含運鏡、景別、燈光層次、構圖、鏡頭光學、色彩、時間效果與多人敘事。每條都有實際生成的預覽影片與可複用的提示詞，不是只有文字說明。</p>
+          <p>下筆寫分鏡時，直接引用編號。例如《霧夜山路 DB5》的五個鏡頭，就是 MEL-030 航拍拉遠、MEL-025 後方跟隨、MEL-022 左向弧移、MEL-032 推近揭示、MEL-017 搖臂升起。</p>
+          <p class="quote">好的提示詞不是形容詞堆疊，而是「技法編號＋主體＋光＋限制」。</p>
+        </div>
+        <div class="mel-grid">
+          <div class="mel"><video src="media/mel/mel024.mp4" poster="media/mel/mel024.jpg" muted loop playsinline preload="none" data-loop aria-label="技法預覽 MEL-024 移動追蹤"></video><span><b>MEL-024</b>移動追蹤</span></div>
+          <div class="mel"><video src="media/mel/mel021.mp4" poster="media/mel/mel021.jpg" muted loop playsinline preload="none" data-loop aria-label="技法預覽 MEL-021 360度環繞"></video><span><b>MEL-021</b>360度環繞</span></div>
+          <div class="mel"><video src="media/mel/mel035.mp4" poster="media/mel/mel035.jpg" muted loop playsinline preload="none" data-loop aria-label="技法預覽 MEL-035 推軌變焦"></video><span><b>MEL-035</b>推軌變焦</span></div>
+          <div class="mel"><video src="media/mel/mel017.mp4" poster="media/mel/mel017.jpg" muted loop playsinline preload="none" data-loop aria-label="技法預覽 MEL-017 搖臂升起"></video><span><b>MEL-017</b>搖臂升起</span></div>
+          <div class="mel"><video src="media/mel/mel083.mp4" poster="media/mel/mel083.jpg" muted loop playsinline preload="none" data-loop aria-label="技法預覽 MEL-083 越頂搖臂"></video><span><b>MEL-083</b>越頂搖臂</span></div>
+          <div class="mel"><video src="media/mel/mel084.mp4" poster="media/mel/mel084.jpg" muted loop playsinline preload="none" data-loop aria-label="技法預覽 MEL-084 地球尺度縮放"></video><span><b>MEL-084</b>地球尺度縮放</span></div>
+          <div class="mel"><video src="media/mel/mel119.mp4" poster="media/mel/mel119.jpg" muted loop playsinline preload="none" data-loop aria-label="技法預覽 MEL-119 荷蘭角"></video><span><b>MEL-119</b>荷蘭角</span></div>
+          <div class="mel"><video src="media/mel/mel120.mp4" poster="media/mel/mel120.jpg" muted loop playsinline preload="none" data-loop aria-label="技法預覽 MEL-120 主觀視角"></video><span><b>MEL-120</b>主觀視角</span></div>
+          <div class="mel"><video src="media/mel/mel123.mp4" poster="media/mel/mel123.jpg" muted loop playsinline preload="none" data-loop aria-label="技法預覽 MEL-123 反向角度"></video><span><b>MEL-123</b>反向角度</span></div>
+          <div class="mel"><video src="media/mel/mel087.mp4" poster="media/mel/mel087.jpg" muted loop playsinline preload="none" data-loop aria-label="技法預覽 MEL-087 極近特寫"></video><span><b>MEL-087</b>極近特寫</span></div>
+          <div class="mel"><video src="media/mel/mel148.mp4" poster="media/mel/mel148.jpg" muted loop playsinline preload="none" data-loop aria-label="技法預覽 MEL-148 剪影"></video><span><b>MEL-148</b>剪影</span></div>
+          <div class="mel"><video src="media/mel/mel179.mp4" poster="media/mel/mel179.jpg" muted loop playsinline preload="none" data-loop aria-label="技法預覽 MEL-179 框中框"></video><span><b>MEL-179</b>框中框</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="sec white" id="skills" aria-labelledby="sk-title">
+    <div class="wrap cols">
+      <div class="side">
+        <h2 id="sk-title"><span class="ph">導演 Skill：</span><span class="ph">把「導演怎麼想」</span><span class="ph">寫成流程</span></h2>
+        <p>Skill 是可被 AI 載入的工作說明。每個都有清楚的適用情境、關卡與停止條件。</p>
+      </div>
+      <div class="ledger">
+        <article><div><h3>AIGC 影片導演</h3><span class="tag">laoma-aigc-director</span></div><div><p>從一個點子或一張參考圖開始，推進到完整製作包：角色與視覺開發、劇本、鏡頭設計、H3／Seedance 提示詞、聲音與剪輯規畫、連戲診斷，並設有最終交付檢查。案件資料夾、命名與歸檔也由它統一。</p></div></article>
+        <article><div><h3>選角台企劃包開拍</h3><span class="tag">casting-to-film</span></div><div><p>匯入選角導演台的企劃包，依四道關卡推進，每關停下等核准；全程本機 Codex 出圖、本機 ComfyUI 出片。</p></div></article>
+        <article><div><h3>H3 提示詞寫作</h3><span class="tag">h3-prompt-writing</span></div><div><p>文生影片、圖生影片、首尾幀，以及參考圖、影片、音訊等模式的提示詞結構，對齊關鍵幀與聲景。</p></div></article>
+        <article><div><h3>AI 影像學習導師</h3><span class="tag">ai-video-learning-mentor</span></div><div><p>診斷與批評 AI 影像作品，把鏡頭、表演、聲音、材質與特效問題，轉成可執行的修正建議。</p></div></article>
+        <article><div><h3>程式繪製影片</h3><span class="tag">video-shotcraft · hyperframes</span></div><div><p>HyperFrames 與 Remotion：用 HTML 與程式繪製片頭、字卡、數據動畫與產品宣傳片，輸出可編輯的原始碼。</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Motion -->
+  <section class="sec" id="motion" aria-labelledby="mo-title">
+    <div class="wrap cols">
+      <div class="side">
+        <h2 id="mo-title"><span class="ph">動態效果圖鑑，</span><span class="ph">與自動配對代理</span></h2>
+        <div class="facts">
+          <div><b>379</b><span>種動態效果，含預覽</span></div>
+          <div><b>15</b><span>種基本音效，可合成</span></div>
+        </div>
+      </div>
+      <div class="prose">
+        <p>文字動態、數字跳動、粒子、轉場、介面微動態……每一種效果都有會動的預覽、參數與提示詞範本，並分類標註角色與情緒。</p>
+        <p>給 <code>motion-matcher</code> 代理一份腳本或口播稿，它會切段、為每段挑最合適的效果、填好參數，再交給 HyperFrames 輸出短影音。圖鑑只有一份正本，修改後以腳本同步到技能、代理與雲端表單，避免多份版本不一致。</p>
+        <p>動態影片工作室範本進一步規定：每一幀是時間的純函式、動態與聲音共用同一份時間資料、第 0 幀就要有可讀內容，且不得捏造產品畫面、數字或標誌。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Agent -->
+  <section class="sec white" id="agents" aria-labelledby="ag-title">
+    <div class="wrap">
+      <header class="head">
+        <h2 id="ag-title"><span class="ph">Agent 與排程：</span><span class="ph">每週自己更新的知識庫</span></h2>
+        <p>工具不更新就會過期。所以把「找新東西、審查舊東西、整理成知識」也交給排程。</p>
+      </header>
+      <ol class="steps">
+        <li data-k="週一 08:00"><h3>AIGC 情報</h3><p>依近期工作找 GitHub 熱門專案、新技能與已用工具的更新，寫成中文週報。</p></li>
+        <li data-k="週一 09:13"><h3>技能審查</h3><p>彙整工作中累積的技能觀察，找出該修的技能與規則。</p></li>
+        <li data-k="週一 10:30"><h3>知識庫同步</h3><p>匯出精選工作知識與本週日誌，同步進 NAS 上的 Obsidian 知識庫並驗證。</p></li>
+        <li data-k="隨時"><h3>任務觀察</h3><p>每次工作中遇到的摩擦與修正，都被記錄成觀察，供每週審查使用。</p></li>
+      </ol>
+      <p class="note">排程只在 Claude 桌面版開著時執行；錯過的會在下次開啟時補跑。公司工作內容不在同步範圍。</p>
+    </div>
+  </section>
+
+  <!-- Guards -->
+  <section class="sec" id="guards" aria-labelledby="gd-title">
+    <div class="wrap cols">
+      <div class="side">
+        <h2 id="gd-title"><span class="ph">品質閘門：</span><span class="ph">用程式把</span><span class="ph">規則鎖死</span></h2>
+        <p>規則寫在文件裡會被忘記。重要的規則，我用 Hook 在 AI 動作前後自動檢查，而不是靠提醒。</p>
+      </div>
+      <div class="quad">
+        <article><h3>交付路徑檢查</h3><p>交付檔案前，自動驗證每個連結都存在、是檔案、在授權範圍內；不通過就退回修正。</p></article>
+        <article><h3>回覆語言守門</h3><p>要求所有進度說明與回報使用繁體中文，違規即時退回。</p></article>
+        <article><h3>付費服務先問</h3><p>付費生成服務未經明確允許不得使用，一次同意只適用當次工作。</p></article>
+        <article><h3>即時預覽規則</h3><p>HyperFrames 與 ComfyUI 專案一建立，就在瀏覽器登記並開啟，讓人隨時看見進度。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Local pipeline -->
+  <section class="sec white" id="pipeline" aria-labelledby="pl-title">
+    <div class="wrap cols">
+      <div class="side">
+        <h2 id="pl-title"><span class="ph">本機製作管線，</span><span class="ph">與統一歸檔</span></h2>
+        <p>從出圖、出片到剪輯都在本機完成，每一版都保留可以重做的指令。</p>
+      </div>
+      <div class="ledger">
+        <article><div><h3>Codex 出圖</h3><span class="tag">圖片</span></div><div><p>角色卡、分鏡板、海報與影片關鍵幀，統一用本機 Codex 內建圖像生成；成品複製進案子資料夾。</p></div></article>
+        <article><div><h3>ComfyUI 地端與 Omni</h3><span class="tag">影片</span></div><div><p>本機 ComfyUI 的 H3 影片範本（12GB 顯卡版）、Wan2.2 與防閃爍放大修復；雲端則用節點畫布跑 Omni。</p></div></article>
+        <article><div><h3>Concat、HyperFrames、Remotion</h3><span class="tag">剪輯</span></div><div><p>依拍點剪輯、程式繪製動態圖形與宣傳片，每一版都保留可重複的渲染指令。</p></div></article>
+        <article><div><h3>一個總索引，找得到每個案子</h3><span class="tag">歸檔</span></div><div><p>所有 AIGC 素材依類型歸檔（分鏡板、角色設定、影片、音訊、提示詞模板、測試驗收…），案子以「日期_中文案名_英數補充_版本」命名，並由腳本自動重建總索引。</p><p class="fact">目前索引：<b>168</b> 個影片案 · <b>90</b> 個角色案 · <b>63</b> 個提示詞模板案</p></div></article>
+        <article><div><h3>誠實邊界</h3><span class="tag">原則</span></div><div><p>被擋下的鏡頭、放棄的版本、未驗證的假設，都寫進報告；不把測試說成成果。</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 斜槓開發 -->
+  <section class="sec" id="dev" aria-labelledby="dev-title">
+    <div class="wrap cols">
+      <div class="side">
+        <h2 id="dev-title"><span class="ph">斜槓人生：</span><span class="ph">從影像人到</span><span class="ph">自製工具</span></h2>
+        <p>2025 年開始接觸程式開發，把工作上的麻煩事做成工具，部分在 GitHub 公開。</p>
+      </div>
+      <div class="ledger">
+        <article><div><h3>12 宮格直播監控</h3><span class="tag">監看</span></div><div><p>多路 YouTube 直播放進同一個視窗長時間監看。</p></div></article>
+        <article><div><h3>直播異常警報系統</h3><span class="tag">警報</span></div><div><p>偵測黑屏、凍結與台標消失，截圖並即時通知。</p></div></article>
+        <article><div><h3>影像辨識圖書館</h3><span class="tag">找片</span></div><div><p>本機 AI 辨識影片內容，建立可搜尋、可播放的清冊。</p></div></article>
+        <article><div><h3>AI 影片製作技能</h3><span class="tag">剪輯</span></div><div><p>從口播、文字稿到成片，並管理企劃到驗收流程。</p></div></article>
+        <article><div><h3>新聞工作小工具</h3><span class="tag">新聞</span></div><div><p>即時新聞追蹤，長影片摘要與短影音剪輯建議。</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="next"><div class="wrap"><a href="works.html"><h2><span class="ph">下一章：</span><span class="ph">三十年來的歷年作品</span></h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M14 6l6 6-6 6"/></svg></a></div></section>
+</main>
+
+<div id="site-footer"></div>
+<script src="common.js?v=15"></script>
+</body>
+</html>
