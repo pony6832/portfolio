@@ -10,6 +10,7 @@ $("#works-list").innerHTML = works.map((w, i) => `
       <h3>${w.t}</h3>
       <p class="en" lang="en">${w.en} · ${w.cat}</p>
       <p>${w.s}</p>${(w.v || []).slice(1).map((id) => `
-      <button class="more" type="button" data-v="${id}">播放${clip(id).kind}（${clip(id).dur}）</button>`).join("")}
+      <button class="more" type="button" data-v="${id}">播放${clip(id).kind}（${clip(id).dur}）</button>`).join("")}${w.yt ? `
+      <a class="more" href="${w.yt}" target="_blank" rel="noopener">在 YouTube 觀看 ↗</a>` : ""}
     </div>
   </article>`).join("");

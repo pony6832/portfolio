@@ -261,7 +261,7 @@ code{font:600 .92em var(--latin);background:var(--page);padding:1px 6px}
 .work:nth-child(even) figure{order:2}
 .reel{position:relative;display:block;width:100%;border:0;padding:0;background:none;cursor:pointer}
 .reel:hover .playmark,.reel:focus-visible .playmark{background:var(--page)}
-button.more{justify-self:start;background:none;border:0;padding:8px 0;cursor:pointer}
+a.more,button.more{justify-self:start;background:none;border:0;padding:8px 0;cursor:pointer}
 button.more:hover{background:var(--page)}
 .work .yr{font:800 clamp(2.2rem,4.4vw,4rem)/1 var(--latin);font-stretch:125%;letter-spacing:-.03em}
 .work h3{font-size:clamp(1.6rem,2.6vw,2.3rem);line-height:1.25}

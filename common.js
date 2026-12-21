@@ -11,10 +11,10 @@ const ICON = {
 
 // ===== 資料 =====
 const works = [
-  { t: "MotionControl廣告", en: "Motion Control Commercial", cat: "廣告影像", p: "1990s–2000s", img: "motion-control", s: "以 Motion Control 技術完成的廣告影像歷年精選。軌道控制讓鏡頭每次都走同一條路，學到的是「精準可重複」。", alt: "MotionControl 廣告關鍵影格" },
-  { t: "ADIDAS街頭篇", en: "ADIDAS Street", cat: "廣告影像", p: "2000s", img: "adidas-street", s: "以城市節奏與街頭視覺語言構成的廣告影像歷年精選，訓練在短時間內把一個想法說完整。", alt: "ADIDAS 街頭篇關鍵影格" },
-  { t: "土地／棒球／付出", en: "Land, Baseball, Giving Campaign", cat: "Campaign", p: "2014", img: "land-baseball-giving", s: "以系列化主題連結土地、棒球與付出意象的 campaign 歷年精選。", alt: "土地、棒球、付出 campaign 系列關鍵影格" },
-  { t: "中國時報70年", en: "China Times 70 Years", cat: "紀錄片", p: "2020", img: "china-times-70", s: "記錄印刷現場、工藝與歷史脈絡的影像作品。學會尊重真實，也知道哪一刻值得停下鏡頭。", alt: "中國時報 70 年印刷廠紀錄關鍵影格" },
+  { t: "MotionControl廣告", en: "Motion Control Commercial", cat: "廣告影像", p: "1990s–2000s", img: "motion-control", yt: "https://youtu.be/KDQawI5qNqs", s: "以 Motion Control 技術完成的廣告影像歷年精選。軌道控制讓鏡頭每次都走同一條路，學到的是「精準可重複」。", alt: "MotionControl 廣告關鍵影格" },
+  { t: "ADIDAS街頭篇", en: "ADIDAS Street", cat: "廣告影像", p: "2000s", img: "adidas-street", yt: "https://youtu.be/n7eGl6lTyX0", s: "以城市節奏與街頭視覺語言構成的廣告影像歷年精選，訓練在短時間內把一個想法說完整。", alt: "ADIDAS 街頭篇關鍵影格" },
+  { t: "土地／棒球／付出", en: "Land, Baseball, Giving Campaign", cat: "Campaign", p: "2014", img: "land-baseball-giving", yt: "https://youtu.be/36pj9R_AzQY", s: "以系列化主題連結土地、棒球與付出意象的 campaign 歷年精選。", alt: "土地、棒球、付出 campaign 系列關鍵影格" },
+  { t: "中國時報70年", en: "China Times 70 Years", cat: "紀錄片", p: "2020", img: "china-times-70", yt: "https://youtu.be/hsnFYbnjhFE", s: "記錄印刷現場、工藝與歷史脈絡的影像作品。學會尊重真實，也知道哪一刻值得停下鏡頭。", alt: "中國時報 70 年印刷廠紀錄關鍵影格" },
   { t: "女神放大鏡 年度舞台", en: "2025 The Stage", cat: "節目剪輯", p: "2025", img: "nvshen-year", s: "節目《女神放大鏡》2025 年度舞台：16 位演出者的舞蹈精選依季節分章，另有直式版與直式全員合輯。", v: ["nvshen-year", "nvshen-year-v", "nvshen-dance"], alt: "女神放大鏡年度舞蹈精選影格：舞者在書架布景前跳舞" },
   { t: "AIGC ALL｜60秒 TVC 精華", en: "AIGC ALL 60-second TVC Reel", cat: "AIGC Showreel", p: "2026", img: "aigc-all-60s-tvc", s: "60.1 秒、1920×1080 H.264 的可編輯 AIGC showreel，由 29 個來源與 48 個時間軸項目組成。", v: ["aigc-all-60s-tvc"], alt: "AIGC ALL｜60秒 TVC 精華關鍵影格" },
 ];
