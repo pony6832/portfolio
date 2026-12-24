@@ -21,7 +21,6 @@ const works = [
 // kind：類型；spec：規格與完成月份；tall：直式影片
 const aiVideos = [
   // MV 與音樂影片
-  { id: "wangyang-v02", t: "旺羊獻瑞｜2027", kind: "賀歲 MV", dur: "2:53", spec: "1920×1080 · 24fps · 2026-12", d: "二十位千年古人換上街潮，組成 RAP 天團，把企業精神口號唱成年節嘻哈；全片 AI 角色製作，圖像 Codex、影片 ComfyUI＋MiniMax H3。" },
   { id: "rewind-coast", t: "倒帶海岸線", kind: "MV", dur: "3:53", spec: "1920×1080 · 24fps · 2026-11", d: "一個雨夜，她翻出那年夏天沒沖洗的底片。SUNO 原曲，本機 Codex 出關鍵幀、ComfyUI H3 生成鏡頭，唱詞鏡以歌聲錨定對嘴；歷經三版修訂。" },
   { id: "emily-cuihua", t: "翠花的歌", kind: "MV", dur: "3:26", spec: "1920×1080 · 24fps · 2026-11", d: "艾蜜莉和虎斑貓翠花的日常：雨天相遇、窗邊午後、黃昏河濱。46 鏡、其中 11 鏡對嘴；本機 Codex 出關鍵幀、ComfyUI H3 生成鏡頭，第三版定稿。" },
   { id: "grow-up", t: "帶著他好好長大", kind: "MV", dur: "3:02", spec: "1920×1080 · 24fps · 2026-11", d: "老戲院排練廳裡，一個人一句一句回答「什麼是長大」，天亮時把小時候的自己帶出門。Suno 歌曲、虛構角色，本機 Codex 與 ComfyUI H3 製作。" },
