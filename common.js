@@ -50,6 +50,7 @@ const aiVideos = [
   { id: "shop-fashion", t: "店商服飾測試展示", kind: "服飾展示短片", dur: "0:15", spec: "9:16 · 24fps · 2026-06", tall: 1, d: "白色羽絨外套與機能褲的店商服飾展示：鞋款、拉鍊、釦環與飾品特寫，穿插全身與臉部鏡頭，在白色空間裡呈現材質與版型。" },
   // 技法展示與動態設計
   { id: "knowledge104", t: "老馬知識宇宙｜一部片的誕生", kind: "Showreel", dur: "1:44", spec: "1920×1080 · 30fps · 2026-12", d: "從一張草圖到一部成片：走過百人影像資料庫、角色素材、選角導演台、鏡頭技法庫、本機 H3 出片、雲端提示詞知識庫、動態效果圖鑑與百寶格。" },
+  { id: "taxi-75", t: "北北基桃宜高頻認路｜計程車考照 75 地點", kind: "3D 城市飛行教學片", dur: "10:40", spec: "1920×1080 · 60fps · 2026-12", d: "從北北基宜桃歷屆考題挑出出題 3 次以上的 75 個地點，依臺北、新北、基隆、宜蘭、桃園的順序飛過；橘線標出答案所在的道路，資訊卡列出原題與官方答案。以 OpenStreetMap 建城，程式控制鏡頭逐格渲染。" },
   { id: "six-cities", t: "台灣六都一鏡到底｜線框城市", kind: "動態設計", dur: "3:00", spec: "1920×1080 · 60fps · 2026-12", d: "用 OpenStreetMap 開放資料建出台北、新北、桃園、台中、台南、高雄的黑底線框 3D 城市，鏡頭貼著街道低飛、穿過捷運隧道、繞過地標，一鏡到底接成一支片，附中英字幕。" },
   { id: "ai-edit-ep1", t: "養一個自己的剪輯助理｜系列 10 集（持續更新）", kind: "教學系列", dur: "3:52", spec: "1920×1080 · 30fps · 2026-12", d: "教學系列共 10 集，持續更新中；這裡播第 1 集「給我 4 分鐘，教會你 AI 自動剪輯流程」：認識助理、找工具、講清楚、看它剪一次、讓它記住；ffmpeg、Python、Git、Whisper、auto-editor 五個工具貼給 AI 代理自動安裝。" },
   { id: "technique-showreel", t: "技法庫 DEMO SHOWREEL", kind: "Showreel", dur: "3:00", spec: "1920×1080 · 24fps · 2026-11", d: "三分鐘走完八個章節的鏡頭技法：29 段、46 支全幅示範片，HyperFrames 編排，Lyria 配樂 120 BPM。" },
@@ -117,7 +118,7 @@ const plate = (v, cls = "") => `
   </button>`;
 document.querySelectorAll("[data-videos]").forEach((box) => {
   const cls = (box.dataset.cls || "").split(",");
-  box.innerHTML = box.dataset.videos.split(",").map((id, i) => plate(aiVideos.find((v) => v.id === id.trim()), (cls[i] || "").trim())).join("");
+  box.insertAdjacentHTML("beforeend", box.dataset.videos.split(",").map((id, i) => plate(aiVideos.find((v) => v.id === id.trim()), (cls[i] || "").trim())).join(""));
 });
 // 靜態寫在頁面上的播放鈕（封面、跨頁）也走同一個放映視窗
 document.querySelectorAll("[data-fill]").forEach((el) => {
